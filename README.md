@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, nice to see you. 😎
 
-<!--
-**ParikshaSonawane/ParikshaSonawane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Pariksha, a B.Tech AI & ML student (2027) at NMIMS MPSTME, Shirpur.
+I like building ML projects end to end, from training a model to deploying it.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[Bearing Fault Analysis](https://github.com/ParikshaSonawane/DL-Based-Bearing-Fault-Analysis-Using-Wavelet-Scalograms)**: CNN on wavelet scalograms, 92% accuracy
+- **[Data Center Cooling Optimization](https://github.com/ParikshaSonawane/Adaptive-Data-Center-Cooling-via-MPC-and-Learned-Dynamics)**: RL-based cooling control in a simulated environment
+- **News Snap**: T5 news summarizer with FastAPI + React *(add link once public)*
+
+## Tech
+Python · PyTorch · TensorFlow · FastAPI · React · SQL · Power BI · Streamlit
