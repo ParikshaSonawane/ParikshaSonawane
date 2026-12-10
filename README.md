@@ -1,7 +1,10 @@
-# Hey, nice to see you. 😎
+# Hey, nice to meet you. I'm Pariksha 🤝
 
-I'm Pariksha, a B.Tech AI & ML student (2027) at NMIMS MPSTME, Shirpur.
-I like building ML projects end to end, from training a model to deploying it.
+B.Tech AI & ML student (2027) at NMIMS MPSTME, Shirpur.
+
+Turning messy data into meaningful models.
+
+Building things that work, putting AI into practice.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pariksha-sonawane)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parikshasonawane1611@gmail.com)
